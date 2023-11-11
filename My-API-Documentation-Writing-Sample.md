@@ -24,3 +24,5 @@ What can one do using the Stripe API?
 As a developer using the Stripe API you can:
 - Check balance on a credit card
 - Do refunds and so on...(core resources)
+
+If I execute this request `GET {{baseUrl}}/v1/balance` , I am going to get the information about the balance that I have on a specific credit card.
