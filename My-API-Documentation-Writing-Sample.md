@@ -144,11 +144,6 @@ Indicates a successful request. The response body contains the requested data.
     ]
 }`
 
-* `object`: Indicates the type of object, which is "balance" in this case.
-* `available`: Provides information about the available balance, including amount, currency, and source types.
-* `livemode`: Indicates whether the account is in live mode (true for live mode, false for test mode).
-* `pending`: Contains details about the pending balance, similar to the available balance structure.
-
 Code **400: Bad Request**
 
 Indicates that the request was malformed or invalid.
