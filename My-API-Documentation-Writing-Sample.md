@@ -2,10 +2,23 @@ This is the technical writing portfolio of Julia Gorobets
 
 # Sample Stripe API Documentation
 ## Introduction
- -> What is Stripe; What's this API all about; Use this API for ... finance management of online stores...
+
+The Stripe API is a set of tools and rules that allows developers to integrate Stripe's payment processing services into their applications or websites. It enables businesses to securely accept and manage online payments, set up subscription billing, handle e-commerce transactions, and create custom payment flows. The API simplifies the process of incorporating robust payment functionality without the need to build an entire payment infrastructure from scratch.
+
 ## How to connect to the Stripe API
-... To connect to the Stripe API, you need to use the https://api.stripe.com base URL.
-You also need to register an account on stripe.com, to be able to get full access...
+
+To connect to the Stripe API, you need to use the https://api.stripe.com base URL. You also need to register an account on stripe.com, to access their services and obtain API keys:
+
+* Go to [Stripe's website](https://stripe.com/) and sign up for an account.
+* Complete the registration process to gain full access to Stripe's services and obtain your API keys.
+* Retrieve API keys: Get your publishable and secret keys from the **Dashboard > Developers section**.
+
+...Paste your API key ...
+Test in a sandbox: Test your integration in Stripe's sandbox environment before deploying in production.
+
+ChatGPT
+
+
 
 ## How to Authenticate to the Stripe API
 go there...do that...obtain the API key...
