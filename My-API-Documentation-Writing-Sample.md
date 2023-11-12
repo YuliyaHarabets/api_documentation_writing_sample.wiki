@@ -26,6 +26,7 @@ Stripe API supports the following type of authentication:
 `"Authorization: Bearer sk_test_51OBLnNB1CQjId2JCEU3bV1ain4HyreYdzgtrMYaMnG37w7zGYjmhBUpDv4FQOLEWR3bWxrUdhcrP3OIe14YVPCec00TgKqgEHu"`
 
 ## Requests and Responses of the Stripe API
+### Requests
 
 The Stripe API supports a variety of requests that allow you to interact with its services. Here are some common types of requests you can make:
 
@@ -63,6 +64,8 @@ The Stripe API supports a variety of requests that allow you to interact with it
 * Purpose: Handles authentication, ensuring secure communication with the Stripe API using API keys.
 * HTTP Method: `POST`, `GET`
 * Endpoint Example: `/v1/identity/verify`
+
+### Responses
 
 When interacting with the Stripe API, **responses** can be categorized as follows:
 
