@@ -29,51 +29,105 @@ Stripe API supports the following type of authentication:
 
 The Stripe API supports a variety of requests that allow you to interact with its services. Here are some common types of requests you can make:
 
-Create:
+**Create:**
 * Purpose: Initiates the creation of a new resource, such as a payment intent, customer, or subscription.
 * HTTP Method: POST
 * Endpoint Example: /v1/payment_intents
 
-Retrieve:
+**Retrieve:**
 * Purpose: Retrieves information about a specific resource, such as a customer, payment intent, or subscription.
 * HTTP Method: GET
 * Endpoint Example: /v1/customers/:customer_id
 
-Update:
+**Update:**
 * Purpose: Modifies the properties of an existing resource, such as updating a customer's information or changing a subscription.
 * HTTP Method: POST or PATCH
 * Endpoint Example: /v1/customers/:customer_id
 
-Delete:
+**Delete:**
 * Purpose: Deletes a resource, such as a customer or a subscription.
 * HTTP Method: DELETE
 * Endpoint Example: /v1/customers/:customer_id
 
-List:
+**List:**
 * Purpose: Retrieves a list of resources, such as a list of customers, payments, or subscriptions.
 * HTTP Method: GET
 * Endpoint Example: /v1/customers
 
-Webhook Endpoints:
+**Webhook Endpoints:**
 * Purpose: Configures and manages webhook endpoints for receiving events.
 * HTTP Method: POST, GET, DELETE
 * Endpoint Example: /v1/webhook_endpoints
 
-Authentication:
+**Authentication:**
 * Purpose: Handles authentication, ensuring secure communication with the Stripe API using API keys.
 * HTTP Method: POST, GET
 * Endpoint Example: /v1/identity/verify
 
-what can you expect as a response...
-200 OK...
-400 Bad Request
+When interacting with the Stripe API, responses can be categorized as follows:
+
+**Successful Response:**
+* Status Code: 200 OK, 201 Created, etc.
+* Purpose: Provides information about the created, retrieved, or updated resource.
+
+**Error Response:**
+* Status Code: 400 Bad Request, 401 Unauthorized, 404 Not Found, etc.
+* Purpose: Indicates that there was an issue with the request. The response includes details about the error, such as an error message and the parameter causing the issue.
+
+**List Response:**
+* Status Code: 200 OK
+* Purpose: Returns a list of resources when listing endpoints are queried.
+
+**Empty Response:**
+* Status Code: 204 No Content
+* Purpose: Indicates a successful request that doesn't return any content (e.g., successful deletion).
+
+**Webhook Event Notification:**
+* Status Code: N/A (Asynchronous)
+* Purpose: Sent asynchronously to your webhook endpoint when an event occurs.
 
 ## Functionality 
 What can one do using the Stripe API?
 
 As a developer using the Stripe API you can:
-- Check balance on a credit card
-- Do refunds and so on...(core resources)
+
+**Process Payments:**
+* Charge cards and handle various payment methods.
+* Implement one-time or recurring payments.
+
+**Manage Customers:**
+* Create, update, and retrieve customer profiles.
+* Store secure payment information.
+
+**Handle Subscriptions**
+* Set up and modify subscription plans.
+
+**Refunds and Disputes:**
+* Issue refunds.
+* Manage disputes and chargebacks.
+
+**Reports and Balances:**
+* Generate financial reports.
+* Check account and payment method balances.
+
+**Custom Checkout:**
+* Integrate customizable checkout forms.
+
+**Webhooks and Notifications:**
+* Receive real-time notifications through webhooks.
+
+**Connect Platforms:**
+* Facilitate payments on connected platforms.
+
+**Fraud Prevention:**
+* Implement tools for fraud prevention.
+
+**Multi-Currency Support:**
+* Support transactions in multiple currencies.
+
+**Payouts and Connect Accounts:**
+* Facilitate transfers and payouts.
+* Manage accounts for connected platforms.
 
 ### Balance 
 You can use the balance request to find out what's the amount available on a credit card...
