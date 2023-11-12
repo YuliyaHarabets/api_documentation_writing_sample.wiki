@@ -139,7 +139,7 @@ End-point:
 #### Responses
 A response will return standard codes.
 
-Code **200: OK  **
+Code **200: OK**
 
 Indicates a successful request. The response body contains the requested data.
 
