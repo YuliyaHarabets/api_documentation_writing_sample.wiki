@@ -1,5 +1,3 @@
-This is the technical writing portfolio of Julia Gorobets
-
 # Sample Stripe API Documentation
 ## Introduction
 
