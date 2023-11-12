@@ -18,13 +18,52 @@ To connect to the Stripe API, you need to use the https://api.stripe.com base UR
 
 The Stripe API uses API keys to authenticate requests. Obtain Your API Keys in the [Stripe Dashboard](https://dashboard.stripe.com/test/dashboard). 
 
-Test mode secret keys have the prefix `sk_test_` and live mode secret keys have the prefix `sk_live_`. Provide your API key as the basic auth username value. Stripe API supports the following types of authentication:
-- bearer token...
-give an example of how it may look like: 
-"Authorization: Bearer sk_test_51OBLnNB1CQjId2JCEU3bV1ain4HyreYdzgtrMYaMnG37w7zGYjmhBUpDv4FQOLEWR3bWxrUdhcrP3OIe14YVPCec00TgKqgEHu"
+Test mode secret keys have the prefix `sk_test_` and live mode secret keys have the prefix `sk_live_`. Provide your API key as the basic auth username value. 
+
+Stripe API supports the following type of authentication:
+ * For cross-origin requests, you can use **Bearer Authentication**:
+
+`"Authorization: Bearer sk_test_51OBLnNB1CQjId2JCEU3bV1ain4HyreYdzgtrMYaMnG37w7zGYjmhBUpDv4FQOLEWR3bWxrUdhcrP3OIe14YVPCec00TgKqgEHu"`
 
 ## Requests and Responses of the Stripe API
-what are the requests you can use...
+
+The Stripe API supports a variety of requests that allow you to interact with its services. Here are some common types of requests you can make:
+
+Create:
+* Purpose: Initiates the creation of a new resource, such as a payment intent, customer, or subscription.
+* HTTP Method: POST
+* Endpoint Example: /v1/payment_intents
+
+Retrieve:
+* Purpose: Retrieves information about a specific resource, such as a customer, payment intent, or subscription.
+* HTTP Method: GET
+* Endpoint Example: /v1/customers/:customer_id
+
+Update:
+* Purpose: Modifies the properties of an existing resource, such as updating a customer's information or changing a subscription.
+* HTTP Method: POST or PATCH
+* Endpoint Example: /v1/customers/:customer_id
+
+Delete:
+* Purpose: Deletes a resource, such as a customer or a subscription.
+* HTTP Method: DELETE
+* Endpoint Example: /v1/customers/:customer_id
+
+List:
+* Purpose: Retrieves a list of resources, such as a list of customers, payments, or subscriptions.
+* HTTP Method: GET
+* Endpoint Example: /v1/customers
+
+Webhook Endpoints:
+* Purpose: Configures and manages webhook endpoints for receiving events.
+* HTTP Method: POST, GET, DELETE
+* Endpoint Example: /v1/webhook_endpoints
+
+Authentication:
+* Purpose: Handles authentication, ensuring secure communication with the Stripe API using API keys.
+* HTTP Method: POST, GET
+* Endpoint Example: /v1/identity/verify
+
 what can you expect as a response...
 200 OK...
 400 Bad Request
