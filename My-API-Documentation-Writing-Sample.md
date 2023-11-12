@@ -156,6 +156,6 @@ Indicates that the request was malformed or invalid.
     }
 }`
 
-#### Parameters:
+#### Parameters
 
 No parameters.
