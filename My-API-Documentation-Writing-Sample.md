@@ -130,17 +130,19 @@ As a developer using the Stripe API you can:
 * Manage accounts for connected platforms.
 
 ### Balance 
-You can use the balance request to find out what's the amount available on a credit card...
+You can use the balance request to inquire about the available amount on a credit card. Only a `GET` operation is allowed for this request.
 
-`GET` operation is possible only for this request!  
-End-point for this operation:
+End-point:
 
 `{{baseUrl}}/v1/balance`
 
 #### Responses
 A response will return standard codes.
 
-Code `200: OK`  
+Code **200: OK  **
+
+Indicates a successful request. The response body contains the requested data.
+
 `{
     "object": "balance",
     "available": [
@@ -164,7 +166,23 @@ Code `200: OK`
     ]
 }`
 
+* `object`: Indicates the type of object, which is "balance" in this case.
+* `available`: Provides information about the available balance, including amount, currency, and source types.
+* `livemode`: Indicates whether the account is in live mode (true for live mode, false for test mode).
+* `pending`: Contains details about the pending balance, similar to the available balance structure.
+
+Code **400: Bad Request**
+
+Indicates that the request was malformed or invalid.
+
+`{
+    "error": {
+        "message": "Invalid request parameters",
+        "param": "amount",
+        "type": "invalid_request_error"
+    }
+}`
 
 #### Parameters:
 
-parameter1 - this is when you should use it; type(integer or smth else); optional/mandatory; do we have prefised values; enter an example...
+No parameters.
