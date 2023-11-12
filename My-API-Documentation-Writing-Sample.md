@@ -12,16 +12,14 @@ To connect to the Stripe API, you need to use the https://api.stripe.com base UR
 * Go to [Stripe's website](https://stripe.com/) and sign up for an account.
 * Complete the registration process to gain full access to Stripe's services.
 * Obtain your API keys from the **Dashboard > Developers** section.
-
-...Paste your API key ...
-Test in a sandbox: Test your integration in Stripe's sandbox environment before deploying in production.
-
-ChatGPT
-
-
+* Paste your API key into your application or website code to enable communication with Stripe's services. 
 
 ## How to Authenticate to the Stripe API
-go there...do that...obtain the API key...
+
+The Stripe API uses API keys to authenticate requests. Obtain Your API Keys in the [Stripe Dashboard](https://dashboard.stripe.com/test/dashboard). 
+
+Test mode secret keys have the prefix `sk_test_` and live mode secret keys have the prefix `sk_live_`.
+
 Stripe API supports the following types of authentication:
 - bearer token...
 give an example of how it may look like: 
