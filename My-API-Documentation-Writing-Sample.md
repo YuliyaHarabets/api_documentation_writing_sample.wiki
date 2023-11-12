@@ -67,8 +67,6 @@ When interacting with the Stripe API, **responses** can be categorized as follow
 * Purpose: Indicates a successful request that doesn't return any content (e.g., successful deletion).
 
 ## Functionality 
-What can one do using the Stripe API?
-
 As a developer using the Stripe API, you can:
 
 **Process Payments:**
