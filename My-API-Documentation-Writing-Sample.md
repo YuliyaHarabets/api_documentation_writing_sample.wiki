@@ -10,8 +10,8 @@ The Stripe API is a set of tools and rules that allows developers to integrate S
 To connect to the Stripe API, you need to use the https://api.stripe.com base URL. You also need to register an account on stripe.com, to access their services and obtain API keys:
 
 * Go to [Stripe's website](https://stripe.com/) and sign up for an account.
-* Complete the registration process to gain full access to Stripe's services and obtain your API keys.
-* Retrieve API keys: Get your publishable and secret keys from the **Dashboard > Developers section**.
+* Complete the registration process to gain full access to Stripe's services.
+* Obtain your API keys from the **Dashboard > Developers** section.
 
 ...Paste your API key ...
 Test in a sandbox: Test your integration in Stripe's sandbox environment before deploying in production.
