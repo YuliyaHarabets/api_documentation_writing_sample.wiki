@@ -31,40 +31,40 @@ The Stripe API supports a variety of requests that allow you to interact with it
 
 **Create:**
 * Purpose: Initiates the creation of a new resource, such as a payment intent, customer, or subscription.
-* HTTP Method: POST
-* Endpoint Example: /v1/payment_intents
+* HTTP Method: `POST`
+* Endpoint Example: `/v1/payment_intents`
 
 **Retrieve:**
 * Purpose: Retrieves information about a specific resource, such as a customer, payment intent, or subscription.
-* HTTP Method: GET
-* Endpoint Example: /v1/customers/:customer_id
+* HTTP Method: `GET`
+* Endpoint Example: `/v1/customers/:customer_id`
 
 **Update:**
 * Purpose: Modifies the properties of an existing resource, such as updating a customer's information or changing a subscription.
-* HTTP Method: POST or PATCH
-* Endpoint Example: /v1/customers/:customer_id
+* HTTP Method: `POST` or `PATCH`
+* Endpoint Example: `/v1/customers/:customer_id`
 
 **Delete:**
 * Purpose: Deletes a resource, such as a customer or a subscription.
-* HTTP Method: DELETE
-* Endpoint Example: /v1/customers/:customer_id
+* HTTP Method: `DELETE`
+* Endpoint Example: `/v1/customers/:customer_id`
 
 **List:**
 * Purpose: Retrieves a list of resources, such as a list of customers, payments, or subscriptions.
-* HTTP Method: GET
-* Endpoint Example: /v1/customers
+* HTTP Method: `GET`
+* Endpoint Example: `/v1/customers`
 
 **Webhook Endpoints:**
 * Purpose: Configures and manages webhook endpoints for receiving events.
-* HTTP Method: POST, GET, DELETE
-* Endpoint Example: /v1/webhook_endpoints
+* HTTP Method: `POST`, `GET`, `DELETE`
+* Endpoint Example: `/v1/webhook_endpoints`
 
 **Authentication:**
 * Purpose: Handles authentication, ensuring secure communication with the Stripe API using API keys.
-* HTTP Method: POST, GET
-* Endpoint Example: /v1/identity/verify
+* HTTP Method: `POST`, `GET`
+* Endpoint Example: `/v1/identity/verify`
 
-When interacting with the Stripe API, responses can be categorized as follows:
+When interacting with the Stripe API, **responses** can be categorized as follows:
 
 **Successful Response:**
 * Status Code: 200 OK, 201 Created, etc.
@@ -89,7 +89,7 @@ When interacting with the Stripe API, responses can be categorized as follows:
 ## Functionality 
 What can one do using the Stripe API?
 
-As a developer using the Stripe API you can:
+As a developer using the Stripe API, you can:
 
 **Process Payments:**
 * Charge cards and handle various payment methods.
