@@ -74,17 +74,9 @@ When interacting with the Stripe API, **responses** can be categorized as follow
 * Status Code: 400 Bad Request, 401 Unauthorized, 404 Not Found, etc.
 * Purpose: Indicates that there was an issue with the request. The response includes details about the error, such as an error message and the parameter causing the issue.
 
-**List Response:**
-* Status Code: 200 OK
-* Purpose: Returns a list of resources when listing endpoints are queried.
-
 **Empty Response:**
 * Status Code: 204 No Content
 * Purpose: Indicates a successful request that doesn't return any content (e.g., successful deletion).
-
-**Webhook Event Notification:**
-* Status Code: N/A (Asynchronous)
-* Purpose: Sent asynchronously to your webhook endpoint when an event occurs.
 
 ## Functionality 
 What can one do using the Stripe API?
