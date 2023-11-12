@@ -42,28 +42,13 @@ The Stripe API supports a variety of requests that allow you to interact with it
 
 **Update:**
 * Purpose: Modifies the properties of an existing resource, such as updating a customer's information or changing a subscription.
-* HTTP Method: `POST` or `PATCH`
+* HTTP Method: `PATCH`
 * Endpoint Example: `/v1/customers/:customer_id`
 
 **Delete:**
 * Purpose: Deletes a resource, such as a customer or a subscription.
 * HTTP Method: `DELETE`
 * Endpoint Example: `/v1/customers/:customer_id`
-
-**List:**
-* Purpose: Retrieves a list of resources, such as a list of customers, payments, or subscriptions.
-* HTTP Method: `GET`
-* Endpoint Example: `/v1/customers`
-
-**Webhook Endpoints:**
-* Purpose: Configures and manages webhook endpoints for receiving events.
-* HTTP Method: `POST`, `GET`, `DELETE`
-* Endpoint Example: `/v1/webhook_endpoints`
-
-**Authentication:**
-* Purpose: Handles authentication, ensuring secure communication with the Stripe API using API keys.
-* HTTP Method: `POST`, `GET`
-* Endpoint Example: `/v1/identity/verify`
 
 ### Responses
 
