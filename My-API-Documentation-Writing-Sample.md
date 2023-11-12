@@ -18,9 +18,7 @@ To connect to the Stripe API, you need to use the https://api.stripe.com base UR
 
 The Stripe API uses API keys to authenticate requests. Obtain Your API Keys in the [Stripe Dashboard](https://dashboard.stripe.com/test/dashboard). 
 
-Test mode secret keys have the prefix `sk_test_` and live mode secret keys have the prefix `sk_live_`.
-
-Stripe API supports the following types of authentication:
+Test mode secret keys have the prefix `sk_test_` and live mode secret keys have the prefix `sk_live_`. Provide your API key as the basic auth username value. Stripe API supports the following types of authentication:
 - bearer token...
 give an example of how it may look like: 
 "Authorization: Bearer sk_test_51OBLnNB1CQjId2JCEU3bV1ain4HyreYdzgtrMYaMnG37w7zGYjmhBUpDv4FQOLEWR3bWxrUdhcrP3OIe14YVPCec00TgKqgEHu"
